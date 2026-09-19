@@ -12,9 +12,18 @@ It was so awesome visiting <a href="https://www.costartupweek.com/" target="_bla
 
 ## Artificial Intelligence
 
-Colorado has an amazing AI community, with <a href="https://www.boulderaibuilders.org/" target="_blank">Colorado AI Builders</a> and <a href="https://letsvibe.org/" target="_blank">Let's Vibe</a> offering ongoing events. I missed the <a href="https://www.crusoe.ai/" target="_blank">Crusoe</a> event, but would love to learn more about the Denver AI data center company, as they have been growing like gangbusters.
+Colorado has an amazing AI community, with <a href="https://www.boulderaibuilders.org/" target="_blank">Colorado AI Builders</a> and <a href="https://letsvibe.org/" target="_blank">Let's Vibe</a> offering ongoing events. I missed the <a href="https://www.crusoe.ai/" target="_blank">Crusoe</a> session, but would love to learn more about what they are up to as well.
 
-I learned a ton from Charles Holloway's talk, <a href="https://charlesholloway.io/talks/build-your-own-harness/" target="_blank">Build Your Own Harness for Fun and Profit</a>. Harness engineering is at the frontier where agent self-improvement is actually happening now. Authority, observability, durable execution look like good places to focus on. 
+I loved Charles Holloway's talk, <a href="https://charlesholloway.io/talks/build-your-own-harness/" target="_blank">Build Your Own Harness for Fun and Profit</a>. Harness engineering is at the frontier where agent self-improvement is actually happening. Authority, observability, durable execution look like good places to focus on.
+
+<div class="sean-blog-gallery sean-blog-gallery-stack in-measure">
+  <figure>
+    <a href="/assets/images/seanhelvey/2026/harness-slide.png" target="_blank">
+      <img loading="lazy" decoding="async" alt="Slide titled &quot;Now it can improve itself&quot; with three cards: the prompt, search over system prompts instead of writing one; the harness, generate and score variants of the harness code itself; and the weights, fold what just happened back into the model" src="/assets/images/seanhelvey/2026/harness-slide.png">
+    </a>
+    <figcaption>From <a href="https://charlesholloway.io/talks/build-your-own-harness/" target="_blank">Build Your Own Harness for Fun and Profit</a> by Charles Holloway</figcaption>
+  </figure>
+</div>
 
 ## Startups
 
@@ -23,6 +32,15 @@ The entrepreneurial ecosystem is growing and changing too. My former colleague <
 ## Tech Leadership
 
 Jason Cole leads the Denver chapter of <a href="https://ctolunches.com/" target="_blank">CTO Lunches</a>, and the Colorado Startup Week edition brought over 100 tech leaders to the upper floor of Wynkoop Brewing for free food, drinks, and good conversation. My friends at <a href="https://initialcapacity.io/" target="_blank">Initial Capacity</a> were there to support, and <a href="https://technicalintegrity.com/" target="_blank">Technical Integrity</a> generously sponsored yet another vital piece of the local tech scene.
+
+<div class="sean-blog-gallery sean-blog-gallery-stack in-measure">
+  <figure>
+    <a href="/assets/images/seanhelvey/2026/cto-role.png" target="_blank">
+      <img loading="lazy" decoding="async" alt="McKinsey chart titled &quot;The CTO position is unusually broad and complex&quot;, placing chief information, digital, design, innovation, and technology officers on a grid of business, product, and technology against internal and external focus, with the chief technology officer spanning the widest area" src="/assets/images/seanhelvey/2026/cto-role.png">
+    </a>
+    <figcaption>From McKinsey's <a href="https://www.mckinsey.com/capabilities/operations/our-insights/why-you-need-a-cto-and-how-to-make-her-successful" target="_blank">Why you need a CTO</a>, via <a href="https://ctolunches.com/" target="_blank">CTO Lunches</a></figcaption>
+  </figure>
+</div>
 
 ## Climate
 
